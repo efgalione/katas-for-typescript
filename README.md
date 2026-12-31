@@ -43,7 +43,7 @@ npx tsc
 
 ## 🧭 Interview Prep Paths
 
-Use these short paths to focus your practice by role. They are suggested starting points, not strict definitions of what each level should know.
+Use these short paths to focus your practice by role. They are suggested starting points, not strict definitions of what each level should know. To explore other topics or build your own path, browse the [Concept Index](#-concept-index).
 
 ### Junior
 
@@ -62,7 +62,7 @@ Use these short paths to focus your practice by role. They are suggested startin
 
 ## 📚 Concept Index
 
-Browse the katas by difficulty below. Each level expands independently; for a role-focused route, see [Interview Prep Paths](#-interview-prep-paths).
+Browse the katas by difficulty below.
 
 <details>
 <summary>🌱 Beginner</summary>
