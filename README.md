@@ -15,21 +15,18 @@ TypeScript is a **structural type system** layered on top of JavaScript:
   - All type annotations, `interface`s, `type` aliases, and generics are completely stripped during compilation.
   - There is zero runtime type overhead—and no runtime type safety unless you write runtime checks (type guards, `typeof`, `in`, schema validation).
 
-## ⚙️ Compiler Strictness (`tsconfig.json`)
-
-This repository enables `strict: true`, which frequently comes up in TypeScript interviews:
-
-- **`strict: true`**
-  - Enables the full suite of strictness checks, most notably `strictNullChecks` (forcing you to handle `null` and `undefined` explicitly).
-  - Enables `noImplicitAny` (preventing silent fallback to `any`).
-
-## ✍️ How to Practice
+## ⚙️ Configuration
 
 Install dependencies once:
 
 ```bash
 npm install
 ```
+
+> [!IMPORTANT]
+> This repository uses `strict: true` in `tsconfig.json`, enabling checks like `strictNullChecks` and `noImplicitAny`.
+
+## ✍️ How to Practice
 
 1. Open a topic's `exercise.ts`, read the top mental-model notes, and implement the `// TODO` stubs.
 2. Run the TypeScript compiler across the repository to verify types:
@@ -40,17 +37,9 @@ npx tsc
 
 3. Compare your implementation against `solution.ts`.
 
-**Notes:**
-- This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.
-- `noEmit` is `true` in `tsconfig.json`, so the compiler checks types without generating JavaScript files.
-
-## 💡 Tip: Learn more with Agent Chat
-
-With a kata exercise open in Agent Chat, try these prompts:
-
-1. “What TypeScript concepts does this exercise test?”
-2. “What common pitfalls should I watch for?”
-3. “Walk me through a tricky case in this exercise step by step.”
+> [!NOTE]
+> This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.
+> `noEmit` is `true` in `tsconfig.json`, so the compiler checks types without generating JavaScript files.
 
 ## 📚 Concept Index
 
@@ -77,3 +66,10 @@ With a kata exercise open in Agent Chat, try these prompts:
 - [03-template-literal-types](topics/03-advanced/03-template-literal-types) — Template literal unions, `Uncapitalize`, and recursive string parsing
 - [04-variance-and-function-types](topics/03-advanced/04-variance-and-function-types) — Covariance, contravariance, and `UnionToIntersection`
 - [05-recursive-and-branded-types](topics/03-advanced/05-recursive-and-branded-types) — `DeepReadonly` and nominal `unique symbol` branded IDs
+
+> [!TIP]
+> With a kata exercise open in Agent Chat, try these prompts:
+>
+> 1. “What TypeScript concepts does this exercise test?”
+> 2. “What common pitfalls should I watch for?”
+> 3. “Walk me through a tricky case in this exercise step by step.”
