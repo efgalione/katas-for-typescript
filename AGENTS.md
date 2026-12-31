@@ -20,7 +20,14 @@ Topics live under `topics/<level>/NN-kebab-case/`, where `<level>` is one of:
 - `topics/02-intermediate/`
 - `topics/03-advanced/`
 
-Use two-digit, zero-padded prefixes (`01-`, `02-`, ...) ordered from foundational to more nuanced within each level.
+Use two-digit, zero-padded prefixes (`01-`, `02-`, ...) ordered from foundational to more nuanced within each level. When adding a topic, choose the next available prefix instead of inserting a duplicate or reusing an existing one.
+
+## Local Setup and Validation
+
+- Install dependencies once with `npm install`.
+- Use `npm run typecheck` as the repository-wide validation command.
+- Run validation after every new or updated kata. Fix only errors caused by the current change; do not modify unrelated topics to hide pre-existing failures.
+- Use Node.js and npm compatible with the versions declared in `package.json`; do not change dependencies unless the task explicitly requires it.
 
 ## Topic Folder Convention (2 Files)
 
@@ -34,6 +41,8 @@ Every topic folder must contain exactly these two files:
 2. `solution.ts`
    - Clean, idiomatic TypeScript solution matching the exact exports of `exercise.ts`.
    - Brief comments explaining *why* a particular pattern, narrowing check, or type constraint is used.
+
+Keep the two kata files focused on the same API and learning concept. Do not add runtime test frameworks or extra source files without an explicit repository need.
 
 ## Level Placement Criteria
 
@@ -52,6 +61,16 @@ Every topic folder must contain exactly these two files:
   - Distributive vs. non-distributive behavior
   - Mapped types with key remapping and template literal types
   - Variance and recursive types
+
+Order katas from direct language mechanics to domain modeling, and from domain modeling to library-grade type-level abstractions.
+
+## Practice and Tutoring Rules
+
+- When a user is solving an exercise, treat the relevant `exercise.ts` as the only implementation target unless they explicitly ask to edit the solution.
+- Do not modify or reveal `solution.ts` during practice.
+- Prefer hints in this order: clarify the concept, point to the relevant control-flow or type narrowing, suggest one small next step, and only then offer more detail.
+- Do not complete the implementation or reveal the full solution unless the user explicitly asks.
+- Explain `// TODO` items and edge cases through questions and examples instead of simply replacing the TODO with code.
 
 ## Definition of Done
 
