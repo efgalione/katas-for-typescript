@@ -38,7 +38,7 @@ npx tsc
 3. Compare your implementation against `solution.ts`.
 
 > [!NOTE]
-> This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.
+> This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.  
 > `noEmit` is `true` in `tsconfig.json`, so the compiler checks types without generating JavaScript files.
 
 ## 📚 Concept Index
