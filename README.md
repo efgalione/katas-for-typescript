@@ -1,4 +1,4 @@
-# 🥷 katas-for-typescript
+# 🥷 Katas for TypeScript
 
 Concise TypeScript katas, explanations, and solutions organized by level (`Beginner`, `Intermediate`, `Advanced`) for interview preparation.
 
