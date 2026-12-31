@@ -2,6 +2,11 @@
 
 Guidelines for adding and maintaining TypeScript katas in `katas-for-typescript`.
 
+## Communication Style
+
+- Give short, concise answers by default.
+- Only provide a detailed or long answer when the user explicitly asks for it.
+
 ## Repository Structure
 
 Topics live under `topics/<level>/NN-kebab-case/`, where `<level>` is one of:
