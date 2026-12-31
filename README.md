@@ -60,7 +60,7 @@ With a kata exercise open in Agent Chat, try these prompts:
 
 ### 🧭 Intermediate
 
-- [01-discriminated-unions-and-exhaustiveness](topics/02-intermediate/01-discriminated-unions-and-exhaustiveness) — Tagged unions, `never` exhaustiveness checks, and safe state modeling
+- [01-discriminated-unions-and-exhaustiveness](topics/02-intermediate/01-discriminated-unions-and-exhaustiveness) — Tagged unions and exhaustive checks
 - [02-type-predicates-and-assertions](topics/02-intermediate/02-type-predicates-and-assertions) — Custom `is` type guards and `asserts` functions
 - [03-keyof-typeof-and-indexed-access](topics/02-intermediate/03-keyof-typeof-and-indexed-access) — `keyof`, `typeof`, and `T[K]` indexed access
 - [04-utility-types](topics/02-intermediate/04-utility-types) — `Pick`, `Omit`, `Partial`, and `Record` for domain DTOs
@@ -68,7 +68,7 @@ With a kata exercise open in Agent Chat, try these prompts:
 
 ### 🚀 Advanced
 
-- [01-conditional-types-and-infer](topics/03-advanced/01-conditional-types-and-infer) — Distributive conditional types, `infer`, and recursive type-level transformations
+- [01-conditional-types-and-infer](topics/03-advanced/01-conditional-types-and-infer) — Conditional types, `infer`, and recursion
 - [02-mapped-types-and-key-remapping](topics/03-advanced/02-mapped-types-and-key-remapping) — Modifiers (`-readonly`, `-?`) and `as` key remapping
 - [03-template-literal-types](topics/03-advanced/03-template-literal-types) — Template literal unions, `Uncapitalize`, and recursive string parsing
 - [04-variance-and-function-types](topics/03-advanced/04-variance-and-function-types) — Covariance, contravariance, and `UnionToIntersection`
