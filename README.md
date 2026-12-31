@@ -1,2 +1,67 @@
 # katas-for-typescript
-Concise TypeScript katas, explanations, and solutions organized by level (Beginner, Intermediate, Advanced) for interview prep.
+
+Concise TypeScript katas, explanations, and solutions organized by level (`Beginner`, `Intermediate`, `Advanced`) for interview preparation.
+
+## Why TypeScript?
+
+TypeScript is a **structural type system** layered on top of JavaScript:
+
+- **Structural typing**
+  - Compatibility is determined by the *shape* of values (their properties and types), not by explicit class or interface names.
+  - Two types with identical members are assignable to each other even if declared separately.
+- **Compile-time checks**
+  - TypeScript verifies types, nullability, exhaustiveness, and contracts statically before your code ever runs.
+- **Erased at runtime**
+  - All type annotations, `interface`s, `type` aliases, and generics are completely stripped during compilation.
+  - There is zero runtime type overhead—and no runtime type safety unless you write runtime checks (type guards, `typeof`, `in`, schema validation).
+
+## Compiler Strictness (`tsconfig.json`)
+
+This repository enables `strict: true`, which frequently comes up in TypeScript interviews:
+
+- **`strict: true`**
+  - Enables the full suite of strictness checks, most notably `strictNullChecks` (forcing you to handle `null` and `undefined` explicitly).
+  - Enables `noImplicitAny` (preventing silent fallback to `any`).
+
+## How to Practice
+
+Install dependencies once:
+
+```bash
+npm install
+```
+
+1. Open a topic's `exercise.ts`, read the top mental-model notes, and implement the `// TODO` stubs.
+2. Run the TypeScript compiler across the repository to verify types:
+
+```bash
+npm run typecheck
+```
+
+3. Compare your implementation against `solution.ts`.
+
+## Concept Index
+
+### Beginner
+
+- [01-narrowing-and-unions](topics/01-beginner/01-narrowing-and-unions) — `typeof`, `in`, truthiness, and union type narrowing
+- [02-strict-null-and-indexed-access](topics/01-beginner/02-strict-null-and-indexed-access) — `strictNullChecks`, safe `Record` lookups, and `??` vs `||`
+- [03-interfaces-type-aliases-and-readonly](topics/01-beginner/03-interfaces-type-aliases-and-readonly) — `interface` vs `type`, intersections, and shallow `readonly`
+- [04-literal-types-and-as-const](topics/01-beginner/04-literal-types-and-as-const) — Literal unions, `as const`, and readonly tuples
+- [05-basic-generics](topics/01-beginner/05-basic-generics) — Generic functions and preserving input-output types
+
+### Intermediate
+
+- [01-discriminated-unions-and-exhaustiveness](topics/02-intermediate/01-discriminated-unions-and-exhaustiveness) — Tagged unions, `never` exhaustiveness checks, and safe state modeling
+- [02-type-predicates-and-assertions](topics/02-intermediate/02-type-predicates-and-assertions) — Custom `is` type guards and `asserts` functions
+- [03-keyof-typeof-and-indexed-access](topics/02-intermediate/03-keyof-typeof-and-indexed-access) — `keyof`, `typeof`, and `T[K]` indexed access
+- [04-utility-types](topics/02-intermediate/04-utility-types) — `Pick`, `Omit`, `Partial`, and `Record` for domain DTOs
+- [05-function-overloads-and-unknown](topics/02-intermediate/05-function-overloads-and-unknown) — `unknown` vs `any` and overloaded call signatures
+
+### Advanced
+
+- [01-conditional-types-and-infer](topics/03-advanced/01-conditional-types-and-infer) — Distributive conditional types, `infer`, and recursive type-level transformations
+- [02-mapped-types-and-key-remapping](topics/03-advanced/02-mapped-types-and-key-remapping) — Modifiers (`-readonly`, `-?`) and `as` key remapping
+- [03-template-literal-types](topics/03-advanced/03-template-literal-types) — Template literal unions, `Uncapitalize`, and recursive string parsing
+- [04-variance-and-function-types](topics/03-advanced/04-variance-and-function-types) — Covariance, contravariance, and `UnionToIntersection`
+- [05-recursive-and-branded-types](topics/03-advanced/05-recursive-and-branded-types) — `DeepReadonly` and nominal `unique symbol` branded IDs
