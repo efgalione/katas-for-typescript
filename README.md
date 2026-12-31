@@ -40,6 +40,14 @@ npm run typecheck
 
 3. Compare your implementation against `solution.ts`.
 
+## Tip: Learn more with Agent Chat
+
+With a kata exercise open in Agent Chat, try these prompts:
+
+1. “What TypeScript concepts does this exercise test?”
+2. “What common pitfalls should I watch for?”
+3. “Walk me through a tricky case in this exercise step by step.”
+
 ## Concept Index
 
 ### Beginner
