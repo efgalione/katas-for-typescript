@@ -41,6 +41,25 @@ npx tsc
 > This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.  
 > `noEmit` is `true` in `tsconfig.json`, so the compiler checks types without generating JavaScript files.
 
+## 🧭 Interview Prep Paths
+
+Use these short paths to focus your practice by role. They are suggested starting points, not strict definitions of what each level should know.
+
+### Junior
+
+1. [Narrowing and unions](topics/01-beginner/01-narrowing-and-unions)
+2. [Strict null and indexed access](topics/01-beginner/02-strict-null-and-indexed-access)
+3. [Basic generics](topics/01-beginner/05-basic-generics)
+4. [Discriminated unions and exhaustiveness](topics/02-intermediate/01-discriminated-unions-and-exhaustiveness)
+
+### Senior
+
+1. [Type predicates and assertions](topics/02-intermediate/02-type-predicates-and-assertions)
+2. [Utility types](topics/02-intermediate/04-utility-types)
+3. [Conditional types and `infer`](topics/03-advanced/01-conditional-types-and-infer)
+4. [Variance and function types](topics/03-advanced/04-variance-and-function-types)
+5. [Recursive and branded types](topics/03-advanced/05-recursive-and-branded-types)
+
 ## 📚 Concept Index
 
 ### 🌱 Beginner
