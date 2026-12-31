@@ -1,6 +1,11 @@
 /*
  * Type Predicates (`is`) & Assertion Functions (`asserts`)
  *
+ * Goals:
+ * 1. Narrow away null and undefined with a type predicate.
+ * 2. Validate an unknown value as an API error.
+ * 3. Assert that an unknown value is a non-empty string.
+ *
  * Mental model:
  * - A type predicate `fn(x: unknown): x is T` narrows `x` in the `if` branch
  *   when `fn(x)` returns `true` (and narrows the `else` branch too).
@@ -22,13 +27,13 @@ export interface ApiError {
 }
 
 export function isDefined<T>(value: T | null | undefined): value is T {
-  // TODO: return true when value is neither null nor undefined
+  // TODO: 1. return true when value is neither null nor undefined
   void value;
   throw new Error('TODO');
 }
 
 export function isApiError(value: unknown): value is ApiError {
-  // TODO: safely check that `value` is a non-null object with numeric `code` and string `message`
+  // TODO: 2. safely check that `value` is a non-null object with numeric `code` and string `message`
   void value;
   throw new Error('TODO');
 }
@@ -37,7 +42,7 @@ export function assertNonEmptyString(
   value: unknown,
   label = 'value',
 ): asserts value is string {
-  // TODO: throw an Error(`${label} must be a non-empty string`) if invalid
+  // TODO: 3. throw an Error(`${label} must be a non-empty string`) if invalid
   void value;
   void label;
   throw new Error('TODO');

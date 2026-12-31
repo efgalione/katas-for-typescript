@@ -1,6 +1,12 @@
 /*
  * Recursive & Branded Types
  *
+ * Goals:
+ * 1. Recursively make objects and arrays readonly while preserving primitives and functions.
+ * 2. Validate and brand a user ID.
+ * 3. Validate and brand an order ID.
+ * 4. Build an order lookup string from a branded user ID.
+ *
  * Mental model:
  * - Recursive types (`DeepReadonly<T>`) apply a transformation down nested
  *   objects/arrays while stopping at primitives and functions.
@@ -23,23 +29,23 @@ export type Brand<T, Name extends string> = T & {
 export type UserId = Brand<string, 'UserId'>;
 export type OrderId = Brand<string, 'OrderId'>;
 
-// TODO: recursively mark objects and arrays `readonly`, leaving primitives and functions untouched
+// TODO: 1. recursively mark objects and arrays `readonly`, leaving primitives and functions untouched
 export type DeepReadonly<T> = T;
 
 export function createUserId(raw: string): UserId {
-  // TODO: validate non-empty string (throw if empty) and return as `UserId`
+  // TODO: 2. validate non-empty string (throw if empty) and return as `UserId`
   void raw;
   throw new Error('TODO');
 }
 
 export function createOrderId(raw: string): OrderId {
-  // TODO: validate non-empty string (throw if empty) and return as `OrderId`
+  // TODO: 3. validate non-empty string (throw if empty) and return as `OrderId`
   void raw;
   throw new Error('TODO');
 }
 
 export function getUserOrders(userId: UserId): string {
-  // TODO: return `orders:${userId}`
+  // TODO: 4. return `orders:${userId}`
   void userId;
   throw new Error('TODO');
 }

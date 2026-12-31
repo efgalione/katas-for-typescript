@@ -1,6 +1,10 @@
 /*
  * Literal Types, `as const` & `satisfies`
  *
+ * Goals:
+ * 1. Check a literal union and identify mutation methods.
+ * 2. Return coordinates as a readonly tuple.
+ *
  * Mental model:
  * - `let x = 'GET'` widens to `string`; `const x = 'GET'` narrows to `'GET'`.
  * - `as const` recursively marks objects/arrays `readonly` and narrows values
@@ -20,13 +24,13 @@ export const HTTP_METHODS = ['GET', 'POST', 'PUT', 'DELETE'] as const;
 export type HttpMethod = (typeof HTTP_METHODS)[number];
 
 export function isMutationMethod(method: HttpMethod): boolean {
-  // TODO: return true for 'POST', 'PUT', 'DELETE'; false for 'GET'
+  // TODO: 1. return true for 'POST', 'PUT', 'DELETE'; false for 'GET'
   void method;
   throw new Error('TODO');
 }
 
 export function createPoint(x: number, y: number): readonly [number, number] {
-  // TODO: return a readonly tuple `[x, y]`
+  // TODO: 2. return a readonly tuple `[x, y]`
   void x;
   void y;
   throw new Error('TODO');

@@ -1,6 +1,12 @@
 /*
  * Template Literal Types
  *
+ * Goals:
+ * 1. Combine entity and action unions into event keys.
+ * 2. Extract route parameter names from a path.
+ * 3. Parse event names from handler names.
+ * 4. Build an event key from an entity and action.
+ *
  * Mental model:
  * - Template literal types (`\`prefix:${T}\``) build string literal unions by
  *   distributing over union type arguments.
@@ -14,20 +20,20 @@
  *   generates `|A| * |B|` members and can hit TS union size limits.
  */
 
-// TODO: convert `'user' | 'post'` + `'created' | 'deleted'` -> `'user:created' | 'user:deleted' | ...`
+// TODO: 1. convert `'user' | 'post'` + `'created' | 'deleted'` -> `'user:created' | 'user:deleted' | ...`
 export type EventKey<Entity extends string, Action extends string> = string;
 
-// TODO: extract route param names from paths like `'/users/:id/posts/:postId'` -> `'id' | 'postId'`
+// TODO: 2. extract route param names from paths like `'/users/:id/posts/:postId'` -> `'id' | 'postId'`
 export type ExtractRouteParams<Path extends string> = string;
 
-// TODO: convert `'onClick'` -> `'click'`, `'onMouseEnter'` -> `'mouseEnter'`, else `never`
+// TODO: 3. convert `'onClick'` -> `'click'`, `'onMouseEnter'` -> `'mouseEnter'`, else `never`
 export type EventNameFromHandler<Handler extends string> = string;
 
 export function emitEvent<E extends string, A extends string>(
   entity: E,
   action: A,
 ): EventKey<E, A> {
-  // TODO: return `${entity}:${action}`
+  // TODO: 4. return `${entity}:${action}`
   void entity;
   void action;
   throw new Error('TODO');

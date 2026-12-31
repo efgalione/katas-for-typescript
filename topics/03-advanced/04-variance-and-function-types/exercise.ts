@@ -1,6 +1,11 @@
 /*
  * Variance & Function Types
  *
+ * Goals:
+ * 1. Convert a union to an intersection using contravariant inference.
+ * 2. Extract a function's parameter tuple.
+ * 3. Invoke a handler with a value of its parameter type.
+ *
  * Mental model:
  * - Return types are **covariant**: `() => Dog` is assignable to `() => Animal`.
  * - Function parameters are **contravariant** (under `strictFunctionTypes`):
@@ -13,10 +18,10 @@
  *   prefer property syntax (`{ handle: (x: Animal) => void }`) for strictness.
  */
 
-// TODO: convert a union `A | B` into an intersection `A & B` using contravariant `infer`
+// TODO: 1. convert a union `A | B` into an intersection `A & B` using contravariant `infer`
 export type UnionToIntersection<U> = U;
 
-// TODO: extract the parameter tuple of a function type `F`, or `never`
+// TODO: 2. extract the parameter tuple of a function type `F`, or `never`
 export type ParamsOf<F> = never;
 
 export interface Handler<in T> {
@@ -24,7 +29,7 @@ export interface Handler<in T> {
 }
 
 export function runWithValue<T>(value: T, handler: Handler<T>): void {
-  // TODO: invoke `handler.handle(value)`
+  // TODO: 3. invoke `handler.handle(value)`
   void value;
   void handler;
   throw new Error('TODO');
