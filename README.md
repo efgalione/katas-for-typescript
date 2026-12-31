@@ -1,8 +1,8 @@
-# katas-for-typescript
+# 🥷 katas-for-typescript
 
 Concise TypeScript katas, explanations, and solutions organized by level (`Beginner`, `Intermediate`, `Advanced`) for interview preparation.
 
-## Why TypeScript?
+## 🎯 Why TypeScript?
 
 TypeScript is a **structural type system** layered on top of JavaScript:
 
@@ -15,7 +15,7 @@ TypeScript is a **structural type system** layered on top of JavaScript:
   - All type annotations, `interface`s, `type` aliases, and generics are completely stripped during compilation.
   - There is zero runtime type overhead—and no runtime type safety unless you write runtime checks (type guards, `typeof`, `in`, schema validation).
 
-## Compiler Strictness (`tsconfig.json`)
+## ⚙️ Compiler Strictness (`tsconfig.json`)
 
 This repository enables `strict: true`, which frequently comes up in TypeScript interviews:
 
@@ -23,7 +23,7 @@ This repository enables `strict: true`, which frequently comes up in TypeScript 
   - Enables the full suite of strictness checks, most notably `strictNullChecks` (forcing you to handle `null` and `undefined` explicitly).
   - Enables `noImplicitAny` (preventing silent fallback to `any`).
 
-## How to Practice
+## ✍️ How to Practice
 
 Install dependencies once:
 
@@ -40,7 +40,7 @@ npm run typecheck
 
 3. Compare your implementation against `solution.ts`.
 
-## Tip: Learn more with Agent Chat
+## 💡 Tip: Learn more with Agent Chat
 
 With a kata exercise open in Agent Chat, try these prompts:
 
@@ -48,9 +48,9 @@ With a kata exercise open in Agent Chat, try these prompts:
 2. “What common pitfalls should I watch for?”
 3. “Walk me through a tricky case in this exercise step by step.”
 
-## Concept Index
+## 📚 Concept Index
 
-### Beginner
+### 🌱 Beginner
 
 - [01-narrowing-and-unions](topics/01-beginner/01-narrowing-and-unions) — `typeof`, `in`, truthiness, and union type narrowing
 - [02-strict-null-and-indexed-access](topics/01-beginner/02-strict-null-and-indexed-access) — `strictNullChecks`, safe `Record` lookups, and `??` vs `||`
@@ -58,7 +58,7 @@ With a kata exercise open in Agent Chat, try these prompts:
 - [04-literal-types-and-as-const](topics/01-beginner/04-literal-types-and-as-const) — Literal unions, `as const`, and readonly tuples
 - [05-basic-generics](topics/01-beginner/05-basic-generics) — Generic functions and preserving input-output types
 
-### Intermediate
+### 🧭 Intermediate
 
 - [01-discriminated-unions-and-exhaustiveness](topics/02-intermediate/01-discriminated-unions-and-exhaustiveness) — Tagged unions, `never` exhaustiveness checks, and safe state modeling
 - [02-type-predicates-and-assertions](topics/02-intermediate/02-type-predicates-and-assertions) — Custom `is` type guards and `asserts` functions
@@ -66,7 +66,7 @@ With a kata exercise open in Agent Chat, try these prompts:
 - [04-utility-types](topics/02-intermediate/04-utility-types) — `Pick`, `Omit`, `Partial`, and `Record` for domain DTOs
 - [05-function-overloads-and-unknown](topics/02-intermediate/05-function-overloads-and-unknown) — `unknown` vs `any` and overloaded call signatures
 
-### Advanced
+### 🚀 Advanced
 
 - [01-conditional-types-and-infer](topics/03-advanced/01-conditional-types-and-infer) — Distributive conditional types, `infer`, and recursive type-level transformations
 - [02-mapped-types-and-key-remapping](topics/03-advanced/02-mapped-types-and-key-remapping) — Modifiers (`-readonly`, `-?`) and `as` key remapping
