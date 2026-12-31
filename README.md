@@ -1,6 +1,8 @@
 # 🥷 Katas for TypeScript
 
-Concise TypeScript katas, explanations, and solutions organized by level (`Beginner`, `Intermediate`, `Advanced`) for interview preparation.
+Use these concise TypeScript katas to prepare for interviews:
+- Follow a suggested prep path tailored to your goals.
+- Browse topics by difficulty: Beginner, Intermediate, or Advanced.
 
 ## 🎯 Why TypeScript?
 
