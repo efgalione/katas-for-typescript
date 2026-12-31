@@ -29,7 +29,11 @@ npm install
 ## ✍️ How to Practice
 
 1. Open a topic's `exercise.ts`, read its goal and mental-model notes, then implement the `// TODO` stubs.
-2. Run `npx tsc` to check types across the repository.
+2. Run the TypeScript compiler across the repository to verify types:
+
+```bash
+npx tsc
+```
 
 3. Compare your implementation against `solution.ts`.
 
