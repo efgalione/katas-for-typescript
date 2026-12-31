@@ -35,10 +35,14 @@ npm install
 2. Run the TypeScript compiler across the repository to verify types:
 
 ```bash
-npm run typecheck
+npx tsc
 ```
 
 3. Compare your implementation against `solution.ts`.
+
+**Notes:**
+- This is intentionally not an npm script, so you learn to use the TypeScript compiler directly.
+- `noEmit` is `true` in `tsconfig.json`, so the compiler checks types without generating JavaScript files.
 
 ## 💡 Tip: Learn more with Agent Chat
 

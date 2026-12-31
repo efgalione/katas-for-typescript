@@ -25,7 +25,7 @@ Use two-digit, zero-padded prefixes (`01-`, `02-`, ...) ordered from foundationa
 ## Local Setup and Validation
 
 - Install dependencies once with `npm install`.
-- Use `npm run typecheck` as the repository-wide validation command.
+- Use `npx tsc` as the repository-wide validation command.
 - Run validation after every new or updated kata. Fix only errors caused by the current change; do not modify unrelated topics to hide pre-existing failures.
 - Use Node.js and npm compatible with the versions declared in `package.json`; do not change dependencies unless the task explicitly requires it.
 
@@ -36,7 +36,7 @@ Every topic folder must contain exactly these two files:
 1. `exercise.ts`
    - Top block comment (`/* ... */`) with a concise concept explanation, mental model, and common interview pitfalls (especially under `strict`).
    - Exported stubs/types with concise `// TODO` comments indicating what to implement.
-   - Keep exports syntactically and structurally valid enough that `npm run typecheck` does not break unrelated topics.
+   - Keep exports syntactically and structurally valid enough that `npx tsc` does not break unrelated topics.
 
 2. `solution.ts`
    - Clean, idiomatic TypeScript solution matching the exact exports of `exercise.ts`.
@@ -78,4 +78,4 @@ Before considering a new or updated kata complete:
 
 1. Both files (`exercise.ts`, `solution.ts`) exist in `topics/<level>/NN-kebab-case/`.
 2. The root [README.md](README.md) Concept Index is updated with a link to the new topic under the appropriate level.
-3. `npm run typecheck` passes with zero errors.
+3. `npx tsc` passes with zero errors.
